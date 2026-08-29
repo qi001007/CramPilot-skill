@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cram Pilot"
+  short_description: "Turn course files into exam sprints"
+  default_prompt: "Use $cram-pilot to convert my course materials and speed-run one chapter for the exam."

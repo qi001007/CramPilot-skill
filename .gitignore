@@ -1,0 +1,14 @@
+# Course materials and generated outputs should never be committed.
+*.pdf
+*.ppt
+*.pptx
+*.doc
+*.docx
+markdown/
+output/
+downloads/
+
+# Credentials and local state.
+.env
+.env.*
+*.key
